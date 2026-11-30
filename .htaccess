@@ -1,0 +1,7 @@
+Options -Indexes
+
+# Historique Git et fichiers de travail non accessibles par le navigateur
+RedirectMatch 404 /\.git
+<FilesMatch "\.(sql|md)$">
+    Require all denied
+</FilesMatch>
