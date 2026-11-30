@@ -310,6 +310,11 @@ $message = is_string($status) ? ($messages[$status] ?? null) : null;
         <img src="assets/img/logo-or.png" alt="">
         <p><a href="tel:+2250141054812">+225 0141054812</a><br><a href="mailto:contact@fournildor.com">contact@fournildor.com</a></p>
         <p>© 2026 Fournil D'or. Tous droits réservés.</p>
+        <p class="credits">Crédits photos (recadrées) : mille-feuille par
+            <a href="https://commons.wikimedia.org/wiki/File:Food_%E5%8D%83%E5%B1%A4%E6%B4%BE,_Millefoglie,_%E4%BD%90%E5%8D%A1%E7%BE%A9%E5%BC%8F%E7%AA%AF%E7%83%A4%E6%8A%AB%E8%96%A9%E5%B1%8B,_ZOCA_Pizzeria_Caffetteria,_%E5%8F%B0%E5%8C%97_(15256330479).jpg">bryan...</a>
+            (<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>), tarte aux fraises par
+            <a href="https://commons.wikimedia.org/wiki/File:Moosewood_strawberry_mascarpone_tart,_2008.jpg">Kathryn Rotondo</a>
+            (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>).</p>
     </div>
 </footer>
 

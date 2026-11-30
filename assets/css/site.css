@@ -1,4 +1,4 @@
-/* Site vitrine Fournil D'or. Indépendant de style.css (administration). */
+/* Site vitrine Fournil D'or. */
 
 :root {
     --or: #f8e090;          /* l'or du logo */
@@ -193,3 +193,5 @@ h3 { font-size: 1.25rem; font-weight: 700; }
     html { scroll-behavior: auto; }
     * { transition: none !important; }
 }
+
+.pied .credits { flex-basis: 100%; font-size: .8rem; opacity: .75; }

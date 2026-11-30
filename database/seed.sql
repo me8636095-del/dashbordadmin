@@ -5,9 +5,9 @@ INSERT INTO produits (nom, prix, image, categorie, description, stock) VALUES
 ('Pain au levain', 2500, 'pain-au-levain.jpg', 'Pains', 'Un délicieux pain artisanal au levain naturel cuit au feu de bois.', 15),
 ('Croissant au beurre', 1500, 'croissant-au-beurre.jpg', 'Viennoiseries', 'Feuilletage croustillant pur beurre de baratte.', 45),
 ('Pain au chocolat', 600, 'pain-au-chocolat.jpg', 'Viennoiseries', 'Un classique irrésistible garni de barres de chocolat noir.', 60),
-('Tarte aux fraises', 3500, 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80', 'Pâtisseries', 'Une tarte croustillante avec crème pâtissière onctueuse et fraises fraîches.', 8),
+('Tarte aux fraises', 3500, 'tarte-aux-fraises.jpg', 'Pâtisseries', 'Une tarte croustillante avec crème pâtissière onctueuse et fraises fraîches.', 8),
 ('Baguette de tradition', 150, 'baguette-de-tradition.jpg', 'Pains', 'La baguette de tradition française croustillante et alvéolée.', 120),
-('Mille-feuille', 1200, 'https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400&q=80', 'Pâtisseries', 'Trois couches de pâte feuilletée caramélisée et crème pâtissière parfumée.', 12);
+('Mille-feuille', 1200, 'mille-feuille.jpg', 'Pâtisseries', 'Trois couches de pâte feuilletée caramélisée et crème pâtissière parfumée.', 12);
 
 INSERT INTO commandes (client_nom, client_telephone, produits_details, total, statut) VALUES
 ('Koffi Kouamé', '+225 0707070707', '2x Baguette de tradition (300 FCFA), 1x Croissant au beurre (1500 FCFA)', 1800, 'Confirmée'),
