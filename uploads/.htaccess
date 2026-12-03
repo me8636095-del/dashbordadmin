@@ -1,0 +1,4 @@
+# Aucun script ne doit etre execute ni servi depuis ce dossier
+<FilesMatch "(?i)\.(php\d?|phtml|phar)$">
+    Require all denied
+</FilesMatch>
